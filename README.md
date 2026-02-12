@@ -1,7 +1,3 @@
-好的，这是去掉了所有 Emoji 的纯净版 README，你可以直接复制使用。
-
----
-
 # Adaptive Sentinel Router
 
 > **A Self-Healing AI Gateway CLI** that optimizes cost and latency by intelligently routing queries between Concentrate AI models using local vector-based intent classification.
