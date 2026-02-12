@@ -1,0 +1,62 @@
+{
+  "intents": [
+    {
+      "name": "coding",
+      "tier": 2,
+      "examples": [
+        "Write a Python script to parse a CSV file",
+        "Fix this bug in my JavaScript code",
+        "Create a REST API endpoint in Flask",
+        "How do I implement a binary search tree?",
+        "Debug this SQL query that returns wrong results",
+        "Write unit tests for this function",
+        "Refactor this class to use dependency injection",
+        "Create a Docker compose file for my app",
+        "Implement authentication middleware in Express",
+        "Write a regex to validate email addresses"
+      ]
+    },
+    {
+      "name": "reasoning",
+      "tier": 2,
+      "examples": [
+        "Explain the trade-offs between SQL and NoSQL databases",
+        "Compare microservices vs monolithic architecture",
+        "What are the implications of CAP theorem?",
+        "Analyze the time complexity of this algorithm",
+        "Design a system that handles 10 million requests per second",
+        "What are the security implications of storing tokens in localStorage?",
+        "Explain how garbage collection works in Java vs Go",
+        "Walk me through the pros and cons of event-driven architecture"
+      ]
+    },
+    {
+      "name": "chat",
+      "tier": 1,
+      "examples": [
+        "Hello, how are you?",
+        "Tell me a joke",
+        "What is the weather like today?",
+        "Summarize this article for me",
+        "Translate this sentence to French",
+        "What is the capital of France?",
+        "Who won the World Cup in 2022?",
+        "Recommend a good book to read",
+        "What time is it in Tokyo?",
+        "Tell me something interesting",
+        "das"
+      ]
+    },
+    {
+      "name": "summarization",
+      "tier": 1,
+      "examples": [
+        "Summarize the key points from this meeting transcript",
+        "Give me a TLDR of this document",
+        "What are the main takeaways from this report?",
+        "Condense this email thread into bullet points",
+        "Provide a brief overview of this research paper"
+      ]
+    }
+  ]
+}

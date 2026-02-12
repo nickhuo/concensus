@@ -1,0 +1,15 @@
+[project]
+name = "concensus"
+version = "1.1.0"
+description = "Adaptive Sentinel Router - Self-Healing AI Gateway CLI"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.27.0",
+    "rich>=13.7.0",
+    "sentence-transformers>=2.7.0",
+    "numpy>=1.26.0",
+    "prompt-toolkit>=3.0.52",
+]
+
+[project.scripts]
+sentinel = "app:main"
